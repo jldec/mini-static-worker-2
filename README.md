@@ -8,3 +8,4 @@ no deps
 
 yay nice
 test
+test
